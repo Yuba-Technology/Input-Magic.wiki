@@ -1,1 +1,1 @@
-[Developer Wiki](https://github.com/Yuba-Technology/Input-Magic/wiki) | Copyright © 2015-2024 Yuba Technology
+[Input Magic](https://github.com/Yuba-Technology/Input-Magic) | Copyright © 2015-2024 Yuba Technology
