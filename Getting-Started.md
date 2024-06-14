@@ -1,5 +1,3 @@
-# Getting Started
-
 Welcome! In this chapter, we will guide you to install and run Input Magic on your computer, and give you a basic understanding of this project.
 
 ## Project Structure
@@ -16,6 +14,7 @@ Input-Magic
 │  ├─images
 │  └─scss
 ├─dist # Compiled files, ready to deploy
+├─docs
 ├─node_modules
 ├─public # Copied to dist on build
 ├─src
@@ -37,6 +36,7 @@ Input-Magic
 
 Before you start, make sure you have the following tools installed on your computer:
 
+- [Git](https://git-scm.com/)
 - [Node.js v20 or later](https://nodejs.org/)
 
 ### Clone the Repository
@@ -74,11 +74,11 @@ npm run server
 
 If everything is set up correctly, you should see a browser window open with the _Input Magic_ application running.
 
-🥳👏👏 Kudos to you! You've successfully installed and launched _Input Magic_ on your machine. But don't worry if you hit a snag - our [FAQ](FAQ.md) page is here to guide you. And remember, the [Discussions](https://github.com/Yuba-Technology/Input-Magic/discussions) section is always open for you to ask questions and share your thoughts. We're here to help!
+🥳👏👏 Kudos to you! You've successfully installed and launched _Input Magic_ on your machine. But don't worry if you hit a snag - our [FAQ](https://github.com/Yuba-Technology/Input-Magic/wiki/FAQ) page is here to guide you. And remember, the [Discussions](https://github.com/Yuba-Technology/Input-Magic/discussions) section is always open for you to ask questions and share your thoughts. We're here to help!
 
 ## Next Steps
 
-Now that you've got _Input Magic_ up and running, you're all set to dive into the codebase and start making your mark. If you're new around here, we recommend starting with the [Contributing Guidelines](.github/CONTRIBUTING.md).
+Now that you've got _Input Magic_ up and running, you're all set to dive into the codebase and start making your mark. If you're new around here, we recommend starting with the [Contributing Guidelines](https://github.com/Yuba-Technology/Input-Magic/blob/main/.github/CONTRIBUTING.md).
 
 We'll be delving into deeper concepts in the upcoming chapters, so stick around!
 
